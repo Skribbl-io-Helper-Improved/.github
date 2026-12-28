@@ -3,7 +3,9 @@
   <h1>Skribbl.io Helper Improved</h1>
   <p>An improved, community-maintained fork of the original Skribbl.io Helper Chrome extension.</p>
   <p>
-    <a href="https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved/archive/refs/heads/master.zip"><strong>⬇ Download the improved version</strong></a>
+    <a href="https://skribbl-io-helper-improved.github.io/"><strong>⬇ Download from the website</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved/archive/refs/heads/master.zip">Download source ZIP</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved">Browse source</a>
   </p>
@@ -24,17 +26,17 @@ While you draw and guess on [skribbl.io](https://skribbl.io/), the extension rea
 
 ## What’s inside
 
-| 🌍 Languages | 🎯 Find the word |
-|:--|:--|
+| 🌍 Languages                                 | 🎯 Find the word                                                                                                      |
+| :------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------- |
 | English, German, Spanish, Korean, and French | Suggestions update as new hints appear; search or sort by alphabetical order, most picked, difficulty, or mixed order |
 
-| ⚡ Quick play | 🎨 Make it yours |
-|:--|:--|
+| ⚡ Quick play                                                            | 🎨 Make it yours                                                                               |
+| :----------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------- |
 | Click a suggestion or use the keyboard to cycle through and submit words | Add custom word lists, disable the official list, and choose Light, Dark, or Catppuccin themes |
 
 ## Install the improved version
 
-1. **[Download the ZIP](https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved/archive/refs/heads/master.zip)** and extract it.
+1. Download the improved extension from the [project website](https://skribbl-io-helper-improved.github.io/), or get the [source ZIP](https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved/archive/refs/heads/master.zip) and extract it.
 2. In Chrome, open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
 4. Open or refresh Skribbl.io and start playing.
