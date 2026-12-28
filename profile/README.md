@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white&style=for-the-badge" alt="Chrome extension">
     <img src="https://img.shields.io/badge/Manifest-V3-34A853?style=for-the-badge" alt="Manifest V3">
     <a href="https://github.com/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved/blob/master/LICENSE">
-      <img src="https://img.shields.io/github/license/Skribbl-io-Helper-Improved/Skribbl.io-Helper-Improved?style=for-the-badge" alt="MIT license">
+      <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT license">
     </a>
   </p>
 </div>
